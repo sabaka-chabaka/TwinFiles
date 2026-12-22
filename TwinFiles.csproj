@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net11.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <PublishAot>true</PublishAot>
+        <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+        <DebugSymbols>false</DebugSymbols>
+        <DebugType>None</DebugType>
+        <CopyOutputSymbolsToPublishDirectory>false</CopyOutputSymbolsToPublishDirectory>
+        <PackAsTool>true</PackAsTool>
+        <ToolCommandName>twinfiles</ToolCommandName>
+    </PropertyGroup>
+
+    <PropertyGroup>
+        <PackageId>TwinFiles</PackageId>
+        <Version>1.0.0</Version>
+        <Authors>sabaka-chabaka</Authors>
+        <Description>Command-line tool that finds duplicate files in a directory by comparing SHA-256 hashes.</Description>
+        <Copyright>Copyright (c) 2026 sabaka-chabaka</Copyright>
+        <PackageLicenseExpression>MIT</PackageLicenseExpression>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <PackageTags>duplicates;files;sha256;cli;dotnet-tool</PackageTags>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <None Include="README.md;LICENSE" Pack="true" PackagePath="\" />
+    </ItemGroup>
+
+</Project>
+ 

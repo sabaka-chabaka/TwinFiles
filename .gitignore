@@ -1,0 +1,20 @@
+# Build output
+bin/
+obj/
+publish/
+
+# NuGet packages
+nupkg/
+*.nupkg
+*.snupkg
+
+# IDE and user files
+.idea/
+.vs/
+*.user
+*.suo
+*.DotSettings.user
+
+# Test results and artifacts
+TestResults/
+artifacts/
