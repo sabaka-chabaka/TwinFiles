@@ -1,12 +1,6 @@
 ﻿using System.Security.Cryptography;
 
-if (args.Length == 0)
-{
-    Console.WriteLine("Usage: twinfiles <directory>");
-    return;
-}
-
-var directory = args[0];
+var directory = args.Length == 0 ? Directory.GetCurrentDirectory() : args[0];
 
 if (!Directory.Exists(directory))
 {
