@@ -23,3 +23,9 @@ twinfiles <directory>
 ## License
 
 [MIT](https://opensource.org/license/mit)
+
+---
+
+<p align="center">
+  Part of <a href="https://github.com/sabaka-chabaka"><b>sabaka-chabaka's community</b></a> 🐾
+</p>
